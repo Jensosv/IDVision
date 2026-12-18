@@ -1,0 +1,4 @@
+# Copy these properties into your local.properties (which is gitignored)
+# to connect IDVision to your own Azure AI Vision resource.
+AZURE_VISION_BASE_URL=https://<your-resource>.cognitiveservices.azure.com/
+AZURE_VISION_API_KEY=<your-azure-vision-subscription-key>

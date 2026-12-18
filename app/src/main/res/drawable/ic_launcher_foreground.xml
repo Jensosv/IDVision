@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer ID card body (centered inside adaptive safe zone) -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M37,40 L71,40 A4,4 0 0,1 75,44 L75,64 A4,4 0 0,1 71,68 L37,68 A4,4 0 0,1 33,64 L33,44 A4,4 0 0,1 37,40 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#475569" />
+
+    <!-- ID portrait avatar: head -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M44,47.5 A3.5,3.5 0 1,0 44,54.5 A3.5,3.5 0 1,0 44,47.5 Z" />
+
+    <!-- ID portrait avatar: shoulders -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M38.5,62 C38.5,58.4 40.9,56.2 44,56.2 C47.1,56.2 49.5,58.4 49.5,62 L49.5,63 L38.5,63 Z" />
+
+    <!-- Extracted text lines on right side of ID card -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M54.5,47.5 L68.5,47.5 A1.5,1.5 0 0,1 70,49 L70,49 A1.5,1.5 0 0,1 68.5,50.5 L54.5,50.5 A1.5,1.5 0 0,1 53,49 L53,49 A1.5,1.5 0 0,1 54.5,47.5 Z" />
+
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M54.5,53 L65.5,53 A1.3,1.3 0 0,1 66.8,54.3 L66.8,54.3 A1.3,1.3 0 0,1 65.5,55.6 L54.5,55.6 A1.3,1.3 0 0,1 53.2,54.3 L53.2,54.3 A1.3,1.3 0 0,1 54.5,53 Z" />
+
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M54.5,58.4 L62.5,58.4 A1.2,1.2 0 0,1 63.7,59.6 L63.7,59.6 A1.2,1.2 0 0,1 62.5,60.8 L54.5,60.8 A1.2,1.2 0 0,1 53.3,59.6 L53.3,59.6 A1.2,1.2 0 0,1 54.5,58.4 Z" />
+
+    <!-- Soft optical scan glow above scan line -->
+    <path android:pathData="M33,44 L75,44 L75,54 L33,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="44"
+                android:endX="54"
+                android:endY="54"
+                android:type="linear">
+                <item android:color="#0022D3EE" android:offset="0.0" />
+                <item android:color="#4022D3EE" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp Vision Cyan horizontal scan laser -->
+    <path
+        android:pathData="M29,54 L79,54"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="29"
+                android:startY="54"
+                android:endX="79"
+                android:endY="54"
+                android:type="linear">
+                <item android:color="#818CF8" android:offset="0.0" />
+                <item android:color="#22D3EE" android:offset="0.5" />
+                <item android:color="#818CF8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 4 rounded scanner corner brackets (Vision Cyan) -->
+    <!-- Top-left -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,43 L28,39 A5,5 0 0,1 33,34 L38,34"
+        android:strokeWidth="3"
+        android:strokeColor="#22D3EE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Top-right -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,34 L75,34 A5,5 0 0,1 80,39 L80,43"
+        android:strokeWidth="3"
+        android:strokeColor="#22D3EE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bottom-left -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,65 L28,69 A5,5 0 0,0 33,74 L38,74"
+        android:strokeWidth="3"
+        android:strokeColor="#22D3EE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bottom-right -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,74 L75,74 A5,5 0 0,0 80,69 L80,65"
+        android:strokeWidth="3"
+        android:strokeColor="#22D3EE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
